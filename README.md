@@ -21,7 +21,6 @@ I'm Chengeat, a video editor and web developer based in Hong Kong. I like small,
 
 - **Video editing** — cuts, motion, and colour at Z-space Studio.
 - **Web development** — static-first pages that load fast at iGood Studio.
-- **Tinkering** — small apps on Cloudflare Workers, D1, and Pages.
 
 <p align="center">
   <picture>
@@ -42,7 +41,6 @@ I'm Chengeat, a video editor and web developer based in Hong Kong. I like small,
   <img src="assets/badges/tencent-cloud.svg" alt="Tencent Cloud">
   <img src="assets/badges/git.svg" alt="Git">
 </p>
-
 <p>
   <img src="assets/badges/davinci-resolve.svg" alt="DaVinci Resolve">
   <img src="assets/badges/capcut.svg" alt="CapCut">
@@ -51,17 +49,17 @@ I'm Chengeat, a video editor and web developer based in Hong Kong. I like small,
   <img src="assets/badges/after-effects.svg" alt="After Effects">
 </p>
 
-### Selected projects
+### Elsewhere
 
-| Project | What it is |
-| :-- | :-- |
-| [**sunxc-zy**](https://github.com/Chengeat/sunxc-zy) · [live](https://sunxc-zy.86666.de5.net) | SUNXC Homework Assistant — a homework help agent. `HTML` |
-| [**dsh-session-management**](https://github.com/Chengeat/dsh-session-management) | Managing chat conversations in DeepSeek Harness. `JavaScript` |
+- [Douyin](https://www.douyin.com/user/MS4wLjABAAAAFWl37Y5lC6DnOTWh6UWSqCqbFn54qy5ii-7FK6kr2EtytobJV8OqIJjxQSOnsOUv)
+- [Bilibili](https://space.bilibili.com/1036870)
+- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/67fa02ef000000001703d1fd)
+- [GitHub](https://github.com/Chengeat)
 
 <p align="right"><a href="https://github.com/Chengeat?tab=repositories">All repositories →</a></p>
 
 ---
 
 <p align="center">
-  <sub>Made with a little edit and a little code · Have a good time~</sub>
+  <sub>Made with a little edit and a little code | Have a good time~</sub>
 </p>
