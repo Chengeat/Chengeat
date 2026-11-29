@@ -16,7 +16,7 @@
   <a href="ZH-README.md">中文</a> · <strong>English</strong>
 </p>
 
-I'm Chengeat, a video editor and web developer. I like small, fast things — a clean cut, a lightweight page, a tool that just works.
+I'm Chengeat, a video editor and web developer. I like small, fast things — a clean cut, a lightweight page, a tool that just works. I'm also a new follower of Turing's approach in the field of graph theory.
 
 - **Video editing** — cuts, motion, and colour at Z-space Studio.
 - **Web development** — static-first pages that load fast at iGood Studio.
