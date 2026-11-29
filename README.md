@@ -11,9 +11,9 @@
   <img src="assets/badges/location-en.svg" alt="Hong Kong, China">
 </p>
 
-<h2 align="center">Have a good time~</h2>
+<h2 align="center">Chengeat | Have a good time~</h2>
 <p align="center">
-  <a href="ZH-README.md">简体中文</a> · <strong>English</strong>
+  <a href="ZH-README.md">中文</a> · <strong>English</strong>
 </p>
 
 I'm Chengeat, a video editor and web developer. I like small, fast things — a clean cut, a lightweight page, a tool that just works.
