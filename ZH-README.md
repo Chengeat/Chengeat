@@ -1,8 +1,4 @@
 <p align="center">
-  <strong>简体中文</strong> · <a href="README.md">English</a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
@@ -16,6 +12,9 @@
 </p>
 
 <h2 align="center">Have a good time~</h2>
+<p align="center">
+  <strong>简体中文</strong> · <a href="README.md">English</a>
+</p>
 
 我是 成成.C，是一名视频编辑与 Web 开发者。喜欢小而快的东西——干净的一刀、轻量的页面、开箱即用的工具。
 
