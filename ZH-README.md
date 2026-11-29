@@ -11,31 +11,44 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Chengeat"><img src="https://img.shields.io/badge/GitHub-Chengeat-1c1c1e?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/香港-中国-6b5ce7?style=flat-square" alt="香港，中国">
+  <a href="https://github.com/Chengeat"><img src="assets/badges/github.svg" alt="GitHub"></a>
+  <img src="assets/badges/location-zh.svg" alt="香港，中国">
 </p>
 
 <h2 align="center">Have a good time~</h2>
 
 我是 Chengeat，常驻香港的视频编辑与 Web 开发者。喜欢小而快的东西——干净的一刀、轻量的页面、开箱即用的工具。
 
-- 🎬 **视频剪辑** @ Z-space Studio —— 剪辑、动效与调色。
-- 💻 **Web 开发** @ iGood Studio —— 静态优先，加载飞快。
-- ☁️ **折腾** —— 用 Cloudflare Workers、D1 和 Pages 做点小应用。
+- **视频剪辑** —— 在 Z-space Studio 负责剪辑、动效与调色。
+- **Web 开发** —— 在 iGood Studio 做静态优先、加载飞快的页面。
+- **折腾** —— 用 Cloudflare Workers、D1 和 Pages 做点小应用。
 
 <p align="center">
-  <img src="assets/stats.zh.svg" alt="Chengeat 的 GitHub 公开活动" width="900">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats.zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats.zh.svg">
+    <img src="assets/stats.zh.svg" alt="Chengeat 的 GitHub 公开活动" width="900">
+  </picture>
 </p>
 
 ### 常用工具
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=1c1c1e" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="assets/badges/javascript.svg" alt="JavaScript">
+  <img src="assets/badges/html5.svg" alt="HTML5">
+  <img src="assets/badges/vue.svg" alt="Vue.js">
+  <img src="assets/badges/react.svg" alt="React">
+  <img src="assets/badges/cloudflare.svg" alt="Cloudflare">
+  <img src="assets/badges/tencent-cloud.svg" alt="Tencent Cloud">
+  <img src="assets/badges/git.svg" alt="Git">
+</p>
+
+<p>
+  <img src="assets/badges/davinci-resolve.svg" alt="DaVinci Resolve">
+  <img src="assets/badges/capcut.svg" alt="CapCut">
+  <img src="assets/badges/photoshop.svg" alt="Photoshop">
+  <img src="assets/badges/premiere-pro.svg" alt="Premiere Pro">
+  <img src="assets/badges/after-effects.svg" alt="After Effects">
 </p>
 
 ### 精选项目

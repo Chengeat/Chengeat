@@ -1,68 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
   <title id="title">Hi, I'm Chengeat.</title>
-  <desc id="desc">Clean geometric banner. Video editor at Z-space Studio, web developer at iGood Studio. Typefaces: Smiley Sans, LXGW WenKai, Source Han Sans (all SIL OFL 1.1).</desc>
+  <desc id="desc">Dark banner. Video editor at Z-space Studio, web developer at iGood Studio.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#0f1428"/>
       <stop offset=".55" stop-color="#1c1a38"/>
       <stop offset="1" stop-color="#2b2140"/>
     </linearGradient>
-    <linearGradient id="accent" x2="1" y2="1">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#a78bfa"/>
       <stop offset="1" stop-color="#67e8f9"/>
     </linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <radialGradient id="blob" cx=".5" cy=".5" r=".5">
       <stop stop-color="#a78bfa" stop-opacity=".28"/>
       <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="190%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity=".35"/>
+    </filter>
   </defs>
 
   <rect width="900" height="300" rx="22" fill="url(#bg)"/>
   <rect width="900" height="300" rx="22" fill="url(#grid)"/>
-  <circle cx="760" cy="80" r="150" fill="url(#glow)"/>
+  <circle cx="784" cy="56" r="150" fill="url(#blob)"/>
 
-  <!-- left accent bar -->
-  <rect x="0" y="0" width="4" height="300" fill="url(#accent)"/>
+  <line x1="9" y1="46" x2="9" y2="254" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
 
-  <!-- right: abstract video timeline + web grid -->
-  <g transform="translate(618 66)">
-    <!-- video clips -->
-    <rect x="0" y="0" width="112" height="64" rx="9" fill="url(#accent)" opacity=".16"/>
-    <rect x="0" y="0" width="112" height="64" rx="9" fill="none" stroke="url(#accent)" stroke-width="1.2" opacity=".55"/>
-    <rect x="124" y="0" width="82" height="64" rx="9" fill="url(#accent)" opacity=".1"/>
-    <rect x="124" y="0" width="82" height="64" rx="9" fill="none" stroke="url(#accent)" stroke-width="1.2" opacity=".38"/>
-    <rect x="218" y="0" width="46" height="64" rx="9" fill="url(#accent)" opacity=".07"/>
-    <rect x="218" y="0" width="46" height="64" rx="9" fill="none" stroke="url(#accent)" stroke-width="1.2" opacity=".26"/>
+  <!-- right: workshop window -->
+  <g transform="translate(558 46)" filter="url(#cardShadow)">
+    <rect width="292" height="208" rx="22" fill="#17172f" stroke="#2b2b4d"/>
+    <circle cx="22" cy="21" r="3.5" fill="#ff5f57"/>
+    <circle cx="35" cy="21" r="3.5" fill="#febc2e"/>
+    <circle cx="48" cy="21" r="3.5" fill="#28c840"/>
+    <text x="70" y="25" fill="#7f7f9c" font-size="10" font-family="'SF Mono','Cascadia Code',Consolas,monospace">z-space / igood</text>
+    <line x1="0" y1="40" x2="292" y2="40" stroke="#24243f"/>
 
-    <!-- timeline -->
-    <line x1="0" y1="90" x2="264" y2="90" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5" stroke-linecap="round"/>
-    <line x1="112" y1="78" x2="112" y2="102" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="112" cy="90" r="4" fill="#67e8f9"/>
+    <!-- clip lane -->
+    <rect x="22" y="58" width="104" height="56" rx="12" fill="url(#accent)" opacity=".2"/>
+    <rect x="22" y="58" width="104" height="56" rx="12" fill="none" stroke="url(#accent)" stroke-opacity=".55"/>
+    <rect x="134" y="58" width="76" height="56" rx="12" fill="url(#accent)" opacity=".12"/>
+    <rect x="134" y="58" width="76" height="56" rx="12" fill="none" stroke="url(#accent)" stroke-opacity=".35"/>
+    <rect x="218" y="58" width="52" height="56" rx="12" fill="url(#accent)" opacity=".07"/>
+    <rect x="218" y="58" width="52" height="56" rx="12" fill="none" stroke="url(#accent)" stroke-opacity=".22"/>
 
-    <!-- web grid lines -->
-    <g stroke="#ffffff" stroke-opacity=".08" stroke-width="1">
-      <line x1="0" y1="128" x2="264" y2="128"/>
-      <line x1="0" y1="150" x2="264" y2="150"/>
-      <line x1="0" y1="172" x2="264" y2="172"/>
-    </g>
-    <circle cx="264" cy="128" r="3" fill="#a78bfa" opacity=".7"/>
-    <circle cx="0" cy="150" r="3" fill="#67e8f9" opacity=".7"/>
-    <circle cx="180" cy="172" r="3" fill="#a78bfa" opacity=".5"/>
+    <!-- timeline + playhead -->
+    <line x1="22" y1="142" x2="270" y2="142" stroke="#2a2a48" stroke-width="2" stroke-linecap="round"/>
+    <line x1="126" y1="132" x2="126" y2="152" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="126" cy="132" r="3.5" fill="#a78bfa"/>
+
+    <!-- code lines -->
+    <rect x="22" y="166" width="26" height="7" rx="3.5" fill="#a78bfa" opacity=".65"/>
+    <rect x="54" y="166" width="96" height="7" rx="3.5" fill="#2a2a48"/>
+    <rect x="22" y="182" width="56" height="7" rx="3.5" fill="#67e8f9" opacity=".55"/>
+    <rect x="84" y="182" width="128" height="7" rx="3.5" fill="#2a2a48"/>
   </g>
 
   <!-- typography -->
-  <g font-family="'Source Han Sans SC','思源黑体',sans-serif">
-    <text x="56" y="80" fill="#c7bde7" font-size="11" letter-spacing="3.5">A LITTLE EDIT, A LITTLE CODE</text>
-  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+    <text x="56" y="70" fill="#9d9db4" font-size="11" letter-spacing="3.4">A LITTLE EDIT, A LITTLE CODE</text>
 
-  <text x="52" y="146" fill="#fcf6ff" font-size="48" font-weight="700" font-family="'Smiley Sans','得意黑',sans-serif">Hi, I'm Chengeat.</text>
+    <text x="53" y="130" fill="#f5f5fb" font-size="46" font-weight="700" letter-spacing="-.6">Hi, I&#39;m Chengeat.</text>
 
-  <text x="55" y="188" fill="#e5d8ee" font-size="17" font-family="'LXGW WenKai','霞鹜文楷',sans-serif">Video editor at Z-space Studio · Web developer at iGood Studio</text>
+    <text x="56" y="166" fill="#b7b7c9" font-size="15">Video editor at Z-space Studio</text>
+    <text x="56" y="188" fill="#b7b7c9" font-size="15">Web developer at iGood Studio</text>
 
-  <g font-family="'Source Han Sans SC','思源黑体',sans-serif">
-    <text x="55" y="226" fill="#bdb5d3" font-size="11" letter-spacing="2.5">VIDEO FIRST / WEB SECOND</text>
+    <g font-size="11.5" fill="#cfcfe0">
+      <rect x="56" y="212" width="102" height="30" rx="15" fill="#1a1a34" stroke="#2e2e50"/>
+      <text x="107" y="231" text-anchor="middle">Video Editor</text>
+      <rect x="166" y="212" width="116" height="30" rx="15" fill="#1a1a34" stroke="#2e2e50"/>
+      <text x="224" y="231" text-anchor="middle">Web Developer</text>
+    </g>
   </g>
 </svg>

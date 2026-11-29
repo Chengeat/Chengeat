@@ -41,9 +41,37 @@ const FONT =
   "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif";
 const COLUMNS = [112, 336, 560, 784];
 
+const THEMES = {
+  light: {
+    bg: ["#ffffff", "#f9f9fd", "#f1f3fb"],
+    stroke: "#e6e6ef",
+    blob: "#b9a8ff",
+    blobOpacity: ".18",
+    accent: ["#6b5ce7", "#3aa0f0"],
+    eyebrow: "#8e8e9c",
+    date: "#b0b0bd",
+    divider: "#ededf5",
+    label: "#8e8e9c",
+    footer: "#b0b0bd",
+  },
+  dark: {
+    bg: ["#141429", "#171733", "#1b1b3d"],
+    stroke: "#2a2a4a",
+    blob: "#a78bfa",
+    blobOpacity: ".16",
+    accent: ["#a78bfa", "#67e8f9"],
+    eyebrow: "#8f8fa8",
+    date: "#6d6d88",
+    divider: "#262644",
+    label: "#8f8fa8",
+    footer: "#6d6d88",
+  },
+};
+
 const COPY = {
   en: {
-    file: "stats.svg",
+    light: "stats.svg",
+    dark: "stats-dark.svg",
     title: `${user} GitHub public activity`,
     desc: "Public repositories, stars on owned non-fork repositories, followers and forks received. No private activity.",
     eyebrow: "A LITTLE EDIT, A LITTLE CODE",
@@ -53,7 +81,8 @@ const COPY = {
     footer: "Public GitHub API · Daily refresh · No private activity",
   },
   zh: {
-    file: "stats.zh.svg",
+    light: "stats.zh.svg",
+    dark: "stats.zh-dark.svg",
     title: `${user} GitHub 公开活动`,
     desc: "公开仓库、原创仓库获得的 Star、关注者与收到的 Fork，不含私有活动。",
     eyebrow: "一点剪辑，一点代码",
@@ -64,14 +93,15 @@ const COPY = {
   },
 };
 
-function render(lang) {
+function render(lang, themeName) {
   const copy = COPY[lang];
+  const theme = THEMES[themeName];
   const values = [stats.publicRepos, stats.stars, stats.followers, stats.forks];
   const metrics = values
     .map(
       (value, index) => `
-      <text x="${COLUMNS[index]}" y="108" fill="url(#accent)" font-size="36" font-weight="700">${value}</text>
-      <text x="${COLUMNS[index]}" y="137" fill="#8e8e9c" font-size="10" letter-spacing="${copy.labelSpacing}">${copy.labels[index]}</text>`,
+      <text x="${COLUMNS[index]}" y="112" fill="url(#accent)" font-size="40" font-weight="700">${value}</text>
+      <text x="${COLUMNS[index]}" y="142" fill="${theme.label}" font-size="10" letter-spacing="${copy.labelSpacing}">${copy.labels[index]}</text>`,
     )
     .join("");
 
@@ -80,42 +110,44 @@ function render(lang) {
   <desc id="desc">${copy.desc}</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#ffffff"/>
-      <stop offset=".6" stop-color="#f9f9fd"/>
-      <stop offset="1" stop-color="#f1f3fb"/>
+      <stop stop-color="${theme.bg[0]}"/>
+      <stop offset=".6" stop-color="${theme.bg[1]}"/>
+      <stop offset="1" stop-color="${theme.bg[2]}"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#8b7cf6"/>
-      <stop offset="1" stop-color="#5bb8f5"/>
+      <stop stop-color="${theme.accent[0]}"/>
+      <stop offset="1" stop-color="${theme.accent[1]}"/>
     </linearGradient>
     <radialGradient id="blob" cx=".5" cy=".5" r=".5">
-      <stop stop-color="#b9a8ff" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#b9a8ff" stop-opacity="0"/>
+      <stop stop-color="${theme.blob}" stop-opacity="${theme.blobOpacity}"/>
+      <stop offset="1" stop-color="${theme.blob}" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="1" y="1" width="898" height="188" rx="18" fill="url(#bg)" stroke="#e6e6ef"/>
+  <rect x="1" y="1" width="898" height="188" rx="20" fill="url(#bg)" stroke="${theme.stroke}"/>
   <circle cx="770" cy="24" r="170" fill="url(#blob)"/>
 
   <g font-family="${FONT}">
-    <text x="30" y="34" fill="#8e8e9c" font-size="12" letter-spacing="${copy.eyebrowSpacing}">${copy.eyebrow}</text>
-    <text x="870" y="34" fill="#b0b0bd" font-size="11" text-anchor="end">${stats.date} UTC</text>
+    <text x="30" y="38" fill="${theme.eyebrow}" font-size="12" letter-spacing="${copy.eyebrowSpacing}">${copy.eyebrow}</text>
+    <text x="870" y="38" fill="${theme.date}" font-size="11" text-anchor="end">${stats.date} UTC</text>
 
-    <path d="M225 66v80m224-80v80m224-80v80" stroke="#ededf5"/>
+    <path d="M224 66v80m224-80v80m224-80v80" stroke="${theme.divider}"/>
 
     <g text-anchor="middle">${metrics}
     </g>
 
-    <text x="30" y="172" fill="#b0b0bd" font-size="10">${copy.footer}</text>
+    <text x="30" y="174" fill="${theme.footer}" font-size="10">${copy.footer}</text>
   </g>
 </svg>
 `;
 }
 
 for (const lang of Object.keys(COPY)) {
-  const copy = COPY[lang];
-  writeFileSync(join(process.cwd(), "assets", copy.file), render(lang), "utf8");
-  console.log(`Updated assets/${copy.file}`);
+  for (const themeName of Object.keys(THEMES)) {
+    const file = COPY[lang][themeName];
+    writeFileSync(join(process.cwd(), "assets", file), render(lang, themeName), "utf8");
+    console.log(`Updated assets/${file}`);
+  }
 }
 
 console.log(

@@ -11,31 +11,44 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Chengeat"><img src="https://img.shields.io/badge/GitHub-Chengeat-1c1c1e?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/Hong_Kong-China-6b5ce7?style=flat-square" alt="Hong Kong, China">
+  <a href="https://github.com/Chengeat"><img src="assets/badges/github.svg" alt="GitHub"></a>
+  <img src="assets/badges/location-en.svg" alt="Hong Kong, China">
 </p>
 
 <h2 align="center">Have a good time~</h2>
 
 I'm Chengeat, a video editor and web developer based in Hong Kong. I like small, fast things — a clean cut, a lightweight page, a tool that just works.
 
-- 🎬 **Video editing** at Z-space Studio — cuts, motion, and colour.
-- 💻 **Web development** at iGood Studio — static-first pages that load fast.
-- ☁️ **Tinkering** — small apps on Cloudflare Workers, D1, and Pages.
+- **Video editing** — cuts, motion, and colour at Z-space Studio.
+- **Web development** — static-first pages that load fast at iGood Studio.
+- **Tinkering** — small apps on Cloudflare Workers, D1, and Pages.
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Chengeat's public GitHub activity" width="900">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats.svg">
+    <img src="assets/stats.svg" alt="Chengeat's public GitHub activity" width="900">
+  </picture>
 </p>
 
 ### Tools I reach for
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=1c1c1e" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="assets/badges/javascript.svg" alt="JavaScript">
+  <img src="assets/badges/html5.svg" alt="HTML5">
+  <img src="assets/badges/vue.svg" alt="Vue.js">
+  <img src="assets/badges/react.svg" alt="React">
+  <img src="assets/badges/cloudflare.svg" alt="Cloudflare">
+  <img src="assets/badges/tencent-cloud.svg" alt="Tencent Cloud">
+  <img src="assets/badges/git.svg" alt="Git">
+</p>
+
+<p>
+  <img src="assets/badges/davinci-resolve.svg" alt="DaVinci Resolve">
+  <img src="assets/badges/capcut.svg" alt="CapCut">
+  <img src="assets/badges/photoshop.svg" alt="Photoshop">
+  <img src="assets/badges/premiere-pro.svg" alt="Premiere Pro">
+  <img src="assets/badges/after-effects.svg" alt="After Effects">
 </p>
 
 ### Selected projects
