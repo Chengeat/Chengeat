@@ -17,7 +17,7 @@
 
 <h2 align="center">Have a good time~</h2>
 
-I'm Chengeat, a video editor and web developer based in Hong Kong. I like small, fast things — a clean cut, a lightweight page, a tool that just works.
+I'm Chengeat, a video editor and web developer. I like small, fast things — a clean cut, a lightweight page, a tool that just works.
 
 - **Video editing** — cuts, motion, and colour at Z-space Studio.
 - **Web development** — static-first pages that load fast at iGood Studio.
