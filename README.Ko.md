@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Chengeat"><img src="assets/badges/github.svg" alt="GitHub"></a>
+  <img src="assets/badges/location-en.svg" alt="Hong Kong, China">
 </p>
 
 <h2 align="center">Chengeat | Have a good time~</h2>
