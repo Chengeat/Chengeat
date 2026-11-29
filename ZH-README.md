@@ -24,7 +24,7 @@
 - ☁️ **折腾** —— 用 Cloudflare Workers、D1 和 Pages 做点小应用。
 
 <p align="center">
-  <img src="assets/stats.zh.svg" alt="GitHub 公开活动：14 个公开仓库、获得 2 个 Star、1 个关注者、收到 0 个 Fork" width="900">
+  <img src="assets/stats.zh.svg" alt="Chengeat 的 GitHub 公开活动" width="900">
 </p>
 
 ### 常用工具

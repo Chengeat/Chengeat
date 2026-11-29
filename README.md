@@ -24,7 +24,7 @@ I'm Chengeat, a video editor and web developer based in Hong Kong. I like small,
 - ☁️ **Tinkering** — small apps on Cloudflare Workers, D1, and Pages.
 
 <p align="center">
-  <img src="assets/stats.svg" alt="GitHub activity: 14 public repositories, 2 stars earned, 1 follower, 0 forks received" width="900">
+  <img src="assets/stats.svg" alt="Chengeat's public GitHub activity" width="900">
 </p>
 
 ### Tools I reach for
