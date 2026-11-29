@@ -13,7 +13,7 @@
 
 <h2 align="center">Chengeat | Have a good time~</h2>
 <p align="center">
-  <a href="ZH-README.md">中文</a> · <strong>English</strong>
+  <a href="README.Zh-Hans.md">简体中文</a> · <a href="README.Zh-Hant.md">繁體中文</a> · <strong>English</strong> · <a href="README.Ja.md">日本語</a> · <a href="README.Ko.md">한국어</a>
 </p>
 
 I'm Chengeat, a video editor and web developer. I like small, fast things — a clean cut, a lightweight page, a tool that just works. I'm also a new follower of Turing's approach in the field of graph theory.

@@ -38,7 +38,7 @@ const stats = {
 };
 
 const FONT =
-  "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif";
+  "-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo','Apple SD Gothic Neo','Malgun Gothic','Microsoft YaHei',sans-serif";
 const COLUMNS = [112, 336, 560, 784];
 
 const THEMES = {
@@ -90,6 +90,39 @@ const COPY = {
     labels: ["公开仓库", "获得 Star", "关注者", "收到 Fork"],
     labelSpacing: 1.2,
     footer: "GitHub 公开 API · 每日刷新 · 不含私有活动",
+  },
+  hant: {
+    light: "stats.hant.svg",
+    dark: "stats.hant-dark.svg",
+    title: `${user} GitHub 公開活動`,
+    desc: "公開儲存庫、原創儲存庫獲得的 Star、追蹤者與收到的 Fork，不含私有活動。",
+    eyebrow: "一點剪輯，一點程式",
+    eyebrowSpacing: 2,
+    labels: ["公開儲存庫", "獲得 Star", "追蹤者", "收到 Fork"],
+    labelSpacing: 1.2,
+    footer: "GitHub 公開 API · 每日更新 · 不含私有活動",
+  },
+  ja: {
+    light: "stats.ja.svg",
+    dark: "stats.ja-dark.svg",
+    title: `${user} の GitHub 公開アクティビティ`,
+    desc: "公開リポジトリ、所有する非フォークリポジトリのスター、フォロワー、受け取ったフォーク。プライベートな活動は含みません。",
+    eyebrow: "少しの編集、少しのコード",
+    eyebrowSpacing: 1.5,
+    labels: ["公開リポジトリ", "獲得スター", "フォロワー", "受信フォーク"],
+    labelSpacing: 1,
+    footer: "GitHub 公開 API · 毎日更新 · プライベート活動なし",
+  },
+  ko: {
+    light: "stats.ko.svg",
+    dark: "stats.ko-dark.svg",
+    title: `${user}의 GitHub 공개 활동`,
+    desc: "공개 저장소, 소유한 포크가 아닌 저장소의 스타, 팔로워, 받은 포크. 비공개 활동은 포함하지 않습니다.",
+    eyebrow: "약간의 편집, 약간의 코드",
+    eyebrowSpacing: 1.5,
+    labels: ["공개 저장소", "받은 스타", "팔로워", "받은 포크"],
+    labelSpacing: 1,
+    footer: "GitHub 공개 API · 매일 갱신 · 비공개 활동 없음",
   },
 };
 

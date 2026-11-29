@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
+  <title id="title">Chengeat GitHub 公開活動</title>
+  <desc id="desc">公開儲存庫、原創儲存庫獲得的 Star、追蹤者與收到的 Fork，不含私有活動。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#141429"/>
+      <stop offset=".6" stop-color="#171733"/>
+      <stop offset="1" stop-color="#1b1b3d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <radialGradient id="blob" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#a78bfa" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="188" rx="20" fill="url(#bg)" stroke="#2a2a4a"/>
+  <circle cx="770" cy="24" r="170" fill="url(#blob)"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo','Apple SD Gothic Neo','Malgun Gothic','Microsoft YaHei',sans-serif">
+    <text x="30" y="38" fill="#8f8fa8" font-size="12" letter-spacing="2">一點剪輯，一點程式</text>
+    <text x="870" y="38" fill="#6d6d88" font-size="11" text-anchor="end">2026-11-29 UTC</text>
+
+    <path d="M224 66v80m224-80v80m224-80v80" stroke="#262644"/>
+
+    <g text-anchor="middle">
+      <text x="112" y="112" fill="url(#accent)" font-size="40" font-weight="700">14</text>
+      <text x="112" y="142" fill="#8f8fa8" font-size="10" letter-spacing="1.2">公開儲存庫</text>
+      <text x="336" y="112" fill="url(#accent)" font-size="40" font-weight="700">3</text>
+      <text x="336" y="142" fill="#8f8fa8" font-size="10" letter-spacing="1.2">獲得 Star</text>
+      <text x="560" y="112" fill="url(#accent)" font-size="40" font-weight="700">1</text>
+      <text x="560" y="142" fill="#8f8fa8" font-size="10" letter-spacing="1.2">追蹤者</text>
+      <text x="784" y="112" fill="url(#accent)" font-size="40" font-weight="700">0</text>
+      <text x="784" y="142" fill="#8f8fa8" font-size="10" letter-spacing="1.2">收到 Fork</text>
+    </g>
+
+    <text x="30" y="174" fill="#6d6d88" font-size="10">GitHub 公開 API · 每日更新 · 不含私有活動</text>
+  </g>
+</svg>

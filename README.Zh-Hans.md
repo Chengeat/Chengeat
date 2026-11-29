@@ -12,7 +12,7 @@
 
 <h2 align="center">Chengeat | Have a good time~</h2>
 <p align="center">
-  <strong>中文</strong> · <a href="README.md">English</a>
+  <strong>简体中文</strong> · <a href="README.Zh-Hant.md">繁體中文</a> · <a href="README.md">English</a> · <a href="README.Ja.md">日本語</a> · <a href="README.Ko.md">한국어</a>
 </p>
 
 我是 成成.C，是一名视频编辑与 Web 开发者，喜欢小而快的东西——干净的一刀、轻量的页面、开箱即用的工具，图灵派新手。。。
