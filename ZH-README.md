@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Chengeat"><img src="assets/badges/github.svg" alt="GitHub"></a>
-  <img src="assets/badges/location-zh.svg" alt="香港，中国">
+  <img src="assets/badges/location-zh.svg" alt="中国香港">
 </p>
 
 <h2 align="center">Have a good time~</h2>
