@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Hi, I'm Chengeat — Z-space Studio 视频编辑，iGood Studio Web 开发者" width="900">
+    <img src="assets/banner-light.svg" alt="Hi, I'm Chengeat" width="900">
   </picture>
 </p>
 
