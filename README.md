@@ -13,7 +13,7 @@
 
 <h2 align="center">Chengeat | Have a good time~</h2>
 <p align="center">
-  <a href="README.Zh-Hans.md">简体中文</a> · <a href="README.Zh-Hant.md">繁體中文</a> · <strong>English</strong> · <a href="README.Ja.md">日本語</a> · <a href="README.Ko.md">한국어</a>
+  <a href="README.Zh-Hans.md">简体中文</a> · <a href="README.Zh-Hant.md">繁體中文</a> · <strong>English</strong>
 </p>
 
 I'm Chengeat, a video editor and web developer. I like small, fast things — a clean cut, a lightweight page, a tool that just works. I'm also a new follower of Turing's approach in the field of graph theory.
@@ -50,9 +50,6 @@ I'm Chengeat, a video editor and web developer. I like small, fast things — a 
 
 ### Elsewhere
 
-- [Douyin](https://www.douyin.com/user/MS4wLjABAAAAFWl37Y5lC6DnOTWh6UWSqCqbFn54qy5ii-7FK6kr2EtytobJV8OqIJjxQSOnsOUv)
-- [Bilibili](https://space.bilibili.com/1036870)
-- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/67fa02ef000000001703d1fd)
 - [GitHub](https://github.com/Chengeat)
 
 <p align="right"><a href="https://github.com/Chengeat?tab=repositories">All repositories →</a></p>

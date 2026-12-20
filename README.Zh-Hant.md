@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="嗨，我是 Chengeat — Z-space Studio 影片剪輯，iGood Studio 網頁開發者" width="900">
+    <img src="assets/banner-light.svg" alt="嗨，我是 Chengeat — 影片剪輯，網頁開發者" width="900">
   </picture>
 </p>
 
@@ -13,13 +13,13 @@
 
 <h2 align="center">Chengeat | Have a good time~</h2>
 <p align="center">
-  <a href="README.Zh-Hans.md">简体中文</a> · <strong>繁體中文</strong> · <a href="README.md">English</a> · <a href="README.Ja.md">日本語</a> · <a href="README.Ko.md">한국어</a>
+  <a href="README.Zh-Hans.md">简体中文</a> · <strong>繁體中文</strong> · <a href="README.md">English</a>
 </p>
 
-我是 成成.C，一名影片剪輯與網頁開發者，喜歡小而快的東西——乾淨的一刀、輕量的頁面、開箱即用的工具，圖靈派新手。
+我是 成成.C，一名影片剪輯與網頁開發者，喜歡小而快的東西——乾淨的一刀、輕量的頁面、開箱即用的工具，圖靈派新手。。。
 
-- **影片剪輯** —— 在 銀河就是工作室 負責剪輯、動效與調色。
-- **網頁開發** —— 在 iGood Studio 團隊 做靜態優先、載入飛快的網站頁面。
+- **影片剪輯** —— 負責剪輯、動效與調色。
+- **網頁開發** —— 做靜態優先、載入飛快的網站頁面。
 
 <p align="center">
   <picture>
@@ -50,9 +50,6 @@
 
 ### 社群媒體
 
-- [抖音](https://www.douyin.com/user/MS4wLjABAAAAFWl37Y5lC6DnOTWh6UWSqCqbFn54qy5ii-7FK6kr2EtytobJV8OqIJjxQSOnsOUv)
-- [B站](https://space.bilibili.com/1036870)
-- [小紅書](https://www.xiaohongshu.com/user/profile/67fa02ef000000001703d1fd)
 - [GitHub](https://github.com/Chengeat)
 
 <p align="right"><a href="https://github.com/Chengeat?tab=repositories">全部儲存庫 →</a></p>

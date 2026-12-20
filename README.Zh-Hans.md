@@ -13,13 +13,13 @@
 
 <h2 align="center">Chengeat | Have a good time~</h2>
 <p align="center">
-  <strong>简体中文</strong> · <a href="README.Zh-Hant.md">繁體中文</a> · <a href="README.md">English</a> · <a href="README.Ja.md">日本語</a> · <a href="README.Ko.md">한국어</a>
+  <strong>简体中文</strong> · <a href="README.Zh-Hant.md">繁體中文</a> · <a href="README.md">English</a>
 </p>
 
 我是 成成.C，是一名视频编辑与 Web 开发者，喜欢小而快的东西——干净的一刀、轻量的页面、开箱即用的工具，图灵派新手。。。
 
-- **视频剪辑** —— 在 银河就是工作室 负责剪辑、动效与调色。
-- **Web 开发** —— 在 iGood Studio 团队 做静态优先、加载飞快的网站页面。
+- **视频剪辑** —— 负责剪辑、动效与调色。
+- **Web 开发** —— 做静态优先、加载飞快的网站页面。
 
 <p align="center">
   <picture>
@@ -50,9 +50,6 @@
 
 ### 社交媒体
 
-- [抖音](https://www.douyin.com/user/MS4wLjABAAAAFWl37Y5lC6DnOTWh6UWSqCqbFn54qy5ii-7FK6kr2EtytobJV8OqIJjxQSOnsOUv)
-- [B站](https://space.bilibili.com/1036870)
-- [小红书](https://www.xiaohongshu.com/user/profile/67fa02ef000000001703d1fd)
 - [GitHub](https://github.com/Chengeat)
 
 <p align="right"><a href="https://github.com/Chengeat?tab=repositories">全部仓库 →</a></p>
